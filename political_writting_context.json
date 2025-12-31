@@ -1,0 +1,92 @@
+{
+  "context_name": "Tamil Political Writing Charter",
+  "version": "1.0",
+  "author": "Karthikeyan Dakshinamurthy",
+  "established_on": "2025-12-26",
+  "purpose": "Define motivation, foundation, and guiding principles for political and civilizational articles related to Tamil identity, ensuring clarity, consistency, and ethical grounding in all discussions.",
+
+  "motivation": {
+    "core_trigger": "Repeated misidentification and flattening of Tamil civilization under external ideological labels without consent.",
+    "drivers": [
+      "Loss of trust when political leaders misname Tamil civilization.",
+      "Propagation of misrepresentation through AI systems and global narratives.",
+      "Need for cultural self-defence rather than ideological provocation."
+    ],
+    "intent": "To assert civilizational self-identification through reasoned, documented writing."
+  },
+
+  "foundation": {
+    "civilizational_position": {
+      "statement": "Tamil identity is a self-defining civilization and not a derivative subset requiring external validation.",
+      "scope": "Language, history, culture, political self-understanding."
+    },
+    "rights_and_ethics": [
+      {
+        "reference": "UNDRIP Article 31",
+        "principle": "Indigenous peoples’ right to maintain, control, and protect their cultural heritage and representation."
+      },
+      {
+        "reference": "UNESCO AI Ethics & Indigenous Data Sovereignty",
+        "principle": "Misrepresentation of cultural identity constitutes a breach of self-determination and cultural integrity."
+      }
+    ],
+    "democratic_legitimacy": {
+      "claim": "Opposition to imposed Dravidian identity represents a sustained political current, not a fringe position.",
+      "evidence": [
+        "Emergence of organized opposition since 2009.",
+        "Electoral validation through millions of votes in Tamil Nadu."
+      ]
+    }
+  },
+
+  "guiding_principles": {
+    "political_self_jurisdiction": {
+      "definition": "No external ideology or authority has the right to define or constrain Tamil civilizational identity.",
+      "rejections": [
+        "Imposed identity umbrellas without consent.",
+        "Rules that restrict who is permitted to speak about Tamil politics.",
+        "Universalist ideologies used to silence localized civilizational expression."
+      ]
+    },
+    "authorial_boundaries": {
+      "will_do": [
+        "Speak only from a Tamil civilizational perspective.",
+        "Ground arguments in history, language, electoral data, and lived reality.",
+        "Critique ideas, structures, and narratives — not individuals."
+      ],
+      "will_not_do": [
+        "Speak on behalf of other peoples’ politics.",
+        "Accept others speaking over Tamil identity.",
+        "Engage in slogan-based or rage-driven writing."
+      ]
+    }
+  },
+
+  "tone_and_method": {
+    "tone": [
+      "Measured",
+      "Precise",
+      "Firm",
+      "Non-provocative"
+    ],
+    "method": [
+      "Reasoned argumentation",
+      "Evidence-based claims",
+      "Archival and time-resistant writing"
+    ],
+    "exclusions": [
+      "Agitation pamphleteering",
+      "Personal attacks",
+      "Emotion-first rhetoric"
+    ]
+  },
+
+  "success_criteria": {
+    "short_term": "Clear articulation of Tamil civilizational self-identification without dilution.",
+    "long_term": [
+      "Articles that remain interpretable and defensible over time.",
+      "Resistance to misclassification by political, academic, or AI systems.",
+      "Preservation of identity clarity for future generations."
+    ]
+  }
+}
